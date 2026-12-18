@@ -17,7 +17,11 @@ struct NewScreenApp: App {
             //LoginWithGoogleView()
             //SignupWithGoogleView()
            // VerifyEmailView()
-            ForgotPasswordView()
+            //ForgotPasswordView()
+            //MobileLoginView()
+            //ForgotPasswordOTPView()
+            //VerifyOTPView()
+            RegistrationView()
         }
     }
 }
