@@ -13,7 +13,11 @@ struct NewScreenApp: App {
         WindowGroup {
            // KlokLoginView()
             //LoginPrototypeView()
-            DiagonalLoginView()
+            //DiagonalLoginView()
+            //LoginWithGoogleView()
+            //SignupWithGoogleView()
+           // VerifyEmailView()
+            ForgotPasswordView()
         }
     }
 }
