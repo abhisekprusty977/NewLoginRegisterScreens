@@ -43,7 +43,22 @@ struct NewScreenApp: App {
            // ShiftyFAQView()
             //ShiftyAddSocialAccountsView()
             //ShiftyReferToFriendsView()
-            ShiftyNotificationView()
+            //ShiftyNotificationView()
+            
+            // MARK: --- NEW
+            
+            //ShiftyHouseShiftingView()
+            //ShiftyScheduleShiftingView()
+            ShiftyLocationView()
+            //ShiftySelectDestinationView()
+            //ShiftyOrderDetailsView()
+           // ShiftyNoCardConfirmationView()
+            //ShiftyPaymentConfirmationView()
+           // ShiftyAddPaymentMethodView()
+           // ShiftyCardAddedSuccessView()
+             // ShiftyOrderConfirmationView()
+            //ShiftyOfficeShiftingView()
+            //ShiftyCommercialShiftingView()
         }
     }
 }
