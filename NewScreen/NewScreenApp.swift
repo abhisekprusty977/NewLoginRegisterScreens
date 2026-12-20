@@ -65,8 +65,17 @@ struct NewScreenApp: App {
             //ShiftyCleaningServiceView()
             // ShiftyCleaningDateTimeView()
             //ShiftyCleaningLocationView()
-           ShiftyCleaningOrderConfirmationView()
+           //ShiftyCleaningOrderConfirmationView()
             //ShiftyCleaningOrderPlacedView()
+            
+            // MARK: -- EVENING PRACTICE
+            ShiftyVehicleServiceView()
+            //ShiftyVehicleConfirmLocationView()
+           // ShiftyLoadingPointView()
+           // ShiftyVehicleOrderDetailsView()
+            //ShiftyVehicleOrderPlacedView()
+           // ShiftyChatView()
+            //ShiftyReviewView()
         }
     }
 }
