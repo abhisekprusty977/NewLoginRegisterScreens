@@ -48,17 +48,25 @@ struct NewScreenApp: App {
             // MARK: --- NEW
             
             //ShiftyHouseShiftingView()
-            //ShiftyScheduleShiftingView()
-            ShiftyLocationView()
+           // ShiftyScheduleShiftingView()
+            //ShiftyLocationView()
             //ShiftySelectDestinationView()
             //ShiftyOrderDetailsView()
-           // ShiftyNoCardConfirmationView()
+            // ShiftyNoCardConfirmationView()
             //ShiftyPaymentConfirmationView()
-           // ShiftyAddPaymentMethodView()
-           // ShiftyCardAddedSuccessView()
-             // ShiftyOrderConfirmationView()
+            //ShiftyAddPaymentMethodView()
+            //ShiftyCardAddedSuccessView()
+            //ShiftyOrderConfirmationView()
             //ShiftyOfficeShiftingView()
             //ShiftyCommercialShiftingView()
+            
+            // MARK: ---- Today NEW
+            
+            //ShiftyCleaningServiceView()
+            // ShiftyCleaningDateTimeView()
+            //ShiftyCleaningLocationView()
+           ShiftyCleaningOrderConfirmationView()
+            //ShiftyCleaningOrderPlacedView()
         }
     }
 }
