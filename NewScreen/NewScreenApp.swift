@@ -11,6 +11,7 @@ import SwiftUI
 struct NewScreenApp: App {
     var body: some Scene {
         WindowGroup {
+            // MARK: UI Implementation
            // KlokLoginView()
             //LoginPrototypeView()
             //DiagonalLoginView()
@@ -45,7 +46,7 @@ struct NewScreenApp: App {
             //ShiftyReferToFriendsView()
             //ShiftyNotificationView()
             
-            // MARK: --- NEW
+            // MARK: --- NEW UI
             
             //ShiftyHouseShiftingView()
            // ShiftyScheduleShiftingView()
@@ -60,7 +61,7 @@ struct NewScreenApp: App {
             //ShiftyOfficeShiftingView()
             //ShiftyCommercialShiftingView()
             
-            // MARK: ---- Today NEW
+            // MARK: ---- Today NEW UI
             
             //ShiftyCleaningServiceView()
             // ShiftyCleaningDateTimeView()
@@ -68,7 +69,7 @@ struct NewScreenApp: App {
            //ShiftyCleaningOrderConfirmationView()
             //ShiftyCleaningOrderPlacedView()
             
-            // MARK: -- EVENING PRACTICE
+            // MARK: -- EVENING PRACTICE UI
             //ShiftyVehicleServiceView()
             //ShiftyVehicleConfirmLocationView()
            // ShiftyLoadingPointView()
@@ -83,41 +84,58 @@ struct NewScreenApp: App {
            //ShiftyPaintingLocationView()
             
             // MARK: Fintech application.... Morning Practices
-            
             //  PayUpiHomeView()
-           // PayUpiMoneyView()
-            PayUpiYouView()
+            // PayUpiMoneyView()
+            // PayUpiYouView()
             // PayUpiBillsChecklistView()
             // PayUpiMobileRechargeView()
             // PayUpiElectricitySuppliersView()
             // PayUpiElectricityAccountView()
             // PayUpiGiftCardsView()
             // PayUpiPostpaidOperatorsView()
-           //  PayUpiDTHProvidersView()
-           //  PayUpiFASTagBanksView()
+            //  PayUpiDTHProvidersView()
+            //  PayUpiFASTagBanksView()
             // PayUpiBroadbandProvidersView()
             // PayUpiCreditCardBanksView()
             // PayUpiGasProvidersView()
-              // PayUpiOffersView()
+            // PayUpiOffersView()
             // PayUpiReferFriendsView()
             // PayUpiSevenForSevenView()
             // PayUpiPocketMoneyOfferView()
             // PayUpiRewardsView()
             // PayUpiCreditReportView()
             // PayUpiFullCreditReportView()
-              // PayUpiDataPrivacyView()
+            // PayUpiDataPrivacyView()
             // PayUpiAirtelPrepaidView()
             // PayUpiHowPeopleFindYouView()
             // PayUpiUPILiteView()
             // PayUpiNotificationsAndEmailsView()
             // PayUpiDataAndPersonalisationView()
-              // PayUpiTermsOfServiceView()
+            // PayUpiTermsOfServiceView()
             // PayUpiRuPayCardBanksView()
             // PayUpiSettingsView()
             // PayUpiYourInfoView()
            // PayUpiAboutView()
             // PayUpiPrivacyAndSecurityView()
             // PayUpiBlockedPeopleView()
+            
+            // MARK: FINTECH APP PART 2 UI
+           // PhoneUPIHomeView()
+           // PhoneUPIOfferZoneView()
+            // PhoneUPIBrandVouchersView()
+           // PhoneUPISearchView()
+           // PhoneUPIAlertsView()
+           // PhoneUPIHistoryView()
+            
+            // MARK: DEC 23
+            //NewsGetStartedView()
+            //RexodusSignInView()
+            //LoginSuccessfulView()
+            //RexodusCreateAccountView()
+            //RexodusCreateAccountStep2View()
+            //ConfirmYourEmailView()
+            //ResetYourPasswordView()
+           // EnterNewPasswordView()
         }
     }
 }
