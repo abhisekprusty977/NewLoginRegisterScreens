@@ -79,8 +79,45 @@ struct NewScreenApp: App {
             
             // MARK: --- Morning PRACTICE DEC 21
             //  ShiftyPaintingServiceView()
-            ShiftyPaintingDateTimeView()
+            //ShiftyPaintingDateTimeView()
            //ShiftyPaintingLocationView()
+            
+            // MARK: Fintech application.... Morning Practices
+            
+            //  PayUpiHomeView()
+           // PayUpiMoneyView()
+            PayUpiYouView()
+            // PayUpiBillsChecklistView()
+            // PayUpiMobileRechargeView()
+            // PayUpiElectricitySuppliersView()
+            // PayUpiElectricityAccountView()
+            // PayUpiGiftCardsView()
+            // PayUpiPostpaidOperatorsView()
+           //  PayUpiDTHProvidersView()
+           //  PayUpiFASTagBanksView()
+            // PayUpiBroadbandProvidersView()
+            // PayUpiCreditCardBanksView()
+            // PayUpiGasProvidersView()
+              // PayUpiOffersView()
+            // PayUpiReferFriendsView()
+            // PayUpiSevenForSevenView()
+            // PayUpiPocketMoneyOfferView()
+            // PayUpiRewardsView()
+            // PayUpiCreditReportView()
+            // PayUpiFullCreditReportView()
+              // PayUpiDataPrivacyView()
+            // PayUpiAirtelPrepaidView()
+            // PayUpiHowPeopleFindYouView()
+            // PayUpiUPILiteView()
+            // PayUpiNotificationsAndEmailsView()
+            // PayUpiDataAndPersonalisationView()
+              // PayUpiTermsOfServiceView()
+            // PayUpiRuPayCardBanksView()
+            // PayUpiSettingsView()
+            // PayUpiYourInfoView()
+           // PayUpiAboutView()
+            // PayUpiPrivacyAndSecurityView()
+            // PayUpiBlockedPeopleView()
         }
     }
 }
