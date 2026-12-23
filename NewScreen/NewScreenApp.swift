@@ -136,6 +136,19 @@ struct NewScreenApp: App {
             //ConfirmYourEmailView()
             //ResetYourPasswordView()
            // EnterNewPasswordView()
+            
+            //MARK: Foodgo Screens NEW
+            //FoodgoSplashView()
+            //FoodgoHomeView()
+            //ProductDetailView()
+           // ProductDetail2View()
+           // ProductDetail3View()
+            //ProductDetail4View()
+           // ProductDetail5View()
+            //PaymentView()
+            //PaymentSuccessPopupView()
+            //UserProfileView()
+            //  CustomerSupportView()
         }
     }
 }
