@@ -149,6 +149,23 @@ struct NewScreenApp: App {
             //PaymentSuccessPopupView()
             //UserProfileView()
             //  CustomerSupportView()
+            
+            //MARK: E-Commerce Application Screens
+            //StylishSplashView()
+            //StylishOnboardingStep1View()
+           // StylishOnboardingStep2View()
+            //StylishOnboardingStep3View()
+            //StylishSignInView()
+           // StylishSignUpView()
+            //StylishForgotPasswordView()
+            //StylishGetStartedView()
+            //StylishHomeView()
+            //StylishTrendingProductsView()
+           // StylishShopPageView()
+           //StylishProfileView()
+             // StylishCheckoutView()
+           //StylishPlaceOrderView()
+            //StylishShippingView()
         }
     }
 }
