@@ -179,7 +179,7 @@ struct NewScreenApp: App {
             //ShoppeHelloCardView()
            // ShoppeProfileView()
             //ShoppeFullProfileView()
-            ShoppeShopView()
+            //ShoppeShopView()
             //ShoppeFlashSaleLiveView()
             //ShoppeFlashSaleView()
             //ShoppeFlashSaleFullView()
@@ -208,6 +208,9 @@ struct NewScreenApp: App {
           //  ShoppeCustomerSupportView()
            // ShoppeVouchersView()
           //  ShoppeSettingsView()
+            
+            //MARK: Practice New Screens december 25
+              HighFidelityStoreView()
         }
     }
 }
