@@ -555,7 +555,7 @@ struct HighFidelityStoreView: View {
                         }
                     } label: {
                         HFProductImageView(
-                            imageName: "jfy_1",
+                            imageName: "a1",
                             fallbackColors: [surfaceGray, surfaceGray],
                             contentAlignment: .top
                         )
