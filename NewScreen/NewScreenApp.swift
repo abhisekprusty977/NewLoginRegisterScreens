@@ -120,12 +120,12 @@ struct NewScreenApp: App {
             // PayUpiBlockedPeopleView()
             
             // MARK: FINTECH APP PART 2 UI
-           // PhoneUPIHomeView()
+            //PhoneUPIHomeView()
            // PhoneUPIOfferZoneView()
             // PhoneUPIBrandVouchersView()
            // PhoneUPISearchView()
            // PhoneUPIAlertsView()
-           // PhoneUPIHistoryView()
+           //PhoneUPIHistoryView()
             
             // MARK: DEC 23
             //NewsGetStartedView()
@@ -210,7 +210,7 @@ struct NewScreenApp: App {
           //  ShoppeSettingsView()
             
             //MARK: Practice New Screens december 25
-              HighFidelityStoreView()
+            //  HighFidelityStoreView()
         }
     }
 }

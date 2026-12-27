@@ -19,7 +19,7 @@ struct PhoneUPIHomeView: View {
     @State private var alertMessage: String = ""
     @State private var showShareSheet: Bool = false
     
-    private let upiID: String = "8339934221@ybl"
+    private let upiID: String = "8339546734@ybl"
     private let bankLabel: String = "Bank Of India - 3523"
     
     // Design System Colors (Matched strictly to IMG_0395..IMG_0399)
