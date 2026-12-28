@@ -176,7 +176,7 @@ struct NewScreenApp: App {
             //ShoppePasswordRecoveryCodeView()
             //ShoppeNewPasswordView()
            // ShoppeMaximumAttemptsView()
-              ShoppeHelloCardView()
+            //  ShoppeHelloCardView()
            // ShoppeProfileView()
             //ShoppeFullProfileView()
             //ShoppeShopView()
@@ -211,6 +211,9 @@ struct NewScreenApp: App {
             
             //MARK: Practice New Screens december 25
             //  HighFidelityStoreView()
+            
+            //MARK: NEW MONDAY DECEMBER 28
+            JioHotstarCloneView()
         }
     }
 }
