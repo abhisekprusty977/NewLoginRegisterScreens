@@ -46,14 +46,14 @@ struct ShoppeHelloCardView: View {
             ShoppeOnboardingCard(
                 title: "Shop Easy",
                 subtitle: "Lorem ipsum dolor sit amet,\nconsectetur adipiscing elit.\nSed non consectetur turpis.\nMorbi eu eleifend lacus.",
-                imageName: "gtwo",
+                imageName: heroImageName,
                 fallbackSymbol: "creditcard.fill",
                 showStartButton: false
             ),
             ShoppeOnboardingCard(
                 title: "Ready?",
                 subtitle: "Lorem ipsum dolor sit amet,\nconsectetur adipiscing elit.",
-                imageName: "gthree",
+                imageName: "gone",
                 fallbackSymbol: "checkmark.seal.fill",
                 showStartButton: true
             )

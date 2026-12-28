@@ -176,7 +176,7 @@ struct NewScreenApp: App {
             //ShoppePasswordRecoveryCodeView()
             //ShoppeNewPasswordView()
            // ShoppeMaximumAttemptsView()
-            //ShoppeHelloCardView()
+              ShoppeHelloCardView()
            // ShoppeProfileView()
             //ShoppeFullProfileView()
             //ShoppeShopView()
