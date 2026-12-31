@@ -213,7 +213,11 @@ struct NewScreenApp: App {
             //  HighFidelityStoreView()
             
             //MARK: NEW MONDAY DECEMBER 28
-            JioHotstarCloneView()
+           // JioHotstarCloneView()
+            
+            //MARK: LAST PUSH OF DEC 31, 2026
+            
+            NectarSplashScreenView()
         }
     }
 }
