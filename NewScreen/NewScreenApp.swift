@@ -217,7 +217,10 @@ struct NewScreenApp: App {
             
             //MARK: LAST PUSH OF DEC 31, 2026
             
-            NectarSplashScreenView()
+           // NectarSplashScreenView()
+            
+            //MARK: JAN 1, 2027
+            NectarOnboardingView()
         }
     }
 }
