@@ -220,7 +220,10 @@ struct NewScreenApp: App {
            // NectarSplashScreenView()
             
             //MARK: JAN 1, 2027
-            NectarOnboardingView()
+           // NectarOnboardingView()
+            
+            // MARK: JAN 2, 2027
+              NectarSignInView()
         }
     }
 }
